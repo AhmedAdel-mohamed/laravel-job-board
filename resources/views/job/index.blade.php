@@ -4,7 +4,7 @@
 
 @foreach ($jobs as $job)
     <div>
-        <h2>{{ $job['title'] }} : {{ $job ['salary'] }}</h2>
+        <h2>{{ $job['title'] }} : {{ $job ['salary'] }} : {{ $job ['email'] }}</h2>
     </div>  
 
 @endforeach
